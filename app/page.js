@@ -7,7 +7,6 @@ export default function Home() {
     <>
     <main className="flex flex-col justify-center items-center">
       <section className="w-[80%] min-h-[90dvh] flex justify-center items-center">
-
         <div className="w-[60%] h-[100%] py-10 flex flex-col justify-center items-start gap-6">
           <h1 className="text-white text-6xl xl:text-8xl font-semibold">Track your expenses in the best possible <span className="text-[#53d37a]">way!</span></h1>
           <p className="text-lg text-[#868686]">ExpenseTracker is an application designed to help track your expenses and give you monthly insights.</p>
@@ -17,7 +16,6 @@ export default function Home() {
         <div className="w-[40%] min-h-[90dvh] relative">
           <Image src="/banner.png" fill={true} style={{objectFit:"contain"}} alt="Expenses related banner image"/>
         </div>
-        
       </section>
 
       <div className="w-[100%] my-5 border border-t border-[#454444]"></div>

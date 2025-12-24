@@ -57,7 +57,7 @@ const Dashboard = () => {
         <h2 className="text-[#868686] text-lg text-center">Welcome to ExpenseTracker<br/> This is your Dashboard.</h2>
       </div>
 
-      <div className="w-[100%] grid grid-cols-3 gap-10 pb-8">
+      <div className="w-[100%] grid grid-cols-3 gap-10">
         <div className="bg-[#2c2c2c] rounded-3xl p-4 flex flex-col items-start justify-center gap-2 card">
           <lord-icon
             src="https://cdn.lordicon.com/mjcariee.json"
